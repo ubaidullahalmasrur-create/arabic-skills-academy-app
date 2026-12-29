@@ -1,0 +1,1212 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Arabic Skills Academy Bangladesh — আরবি শেখার সম্পূর্ণ অ্যাপ</title>
+<meta name="description" content="আরবি ভাষা দক্ষতা একাডেমী বাংলাদেশ — ৯টি খুতবা, ১৬টি হিওয়ার, ১৫টি তা'বীর, ২,১০০+ শব্দের আরবি-বাংলা অভিধান, শব্দভান্ডার, কুইজ, রুটিন ও ভর্তি।">
+<meta name="theme-color" content="#0c5a5e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Arabic Academy">
+<!-- Open Graph / Social Share Preview (within first 2KB for Facebook/WhatsApp crawler) -->
+<link rel="canonical" href="https://ubaidullahalmasrur-create.github.io/arabic-skills-academy-app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bn_BD">
+<meta property="og:site_name" content="Arabic Skills Academy Bangladesh">
+<meta property="og:url" content="https://ubaidullahalmasrur-create.github.io/arabic-skills-academy-app/">
+<meta property="og:title" content="Arabic Skills Academy Bangladesh — আরবি শেখার সম্পূর্ণ বাংলা অ্যাপ">
+<meta property="og:description" content="২,১০০+ শব্দের অভিধান, ৯টি খুতবা, ১৬টি হিওয়ার, ১৫টি তা'বীর, কুইজ ও অনলাইন ক্লাস — সবার সাথে ফ্রি শেয়ার করুন।">
+<meta property="og:image" content="https://ubaidullahalmasrur-create.github.io/arabic-skills-academy-app/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arabic Skills Academy Bangladesh — আরবি ভাষা শেখার সম্পূর্ণ বাংলা অ্যাপ">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Arabic Skills Academy Bangladesh — আরবি শেখার সম্পূর্ণ অ্যাপ">
+<meta name="twitter:description" content="২,১০০+ শব্দের অভিধান, খুতবা, হিওয়ার, তা'বীর, শব্দভান্ডার ও কুইজ।">
+<meta name="twitter:image" content="https://ubaidullahalmasrur-create.github.io/arabic-skills-academy-app/og-image.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="logo.png">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #eff5f3;
+  --bg-soft: #e4eeea;
+  --card: #ffffff;
+  --fg: #10262a;
+  --mut: #496569;
+  --brand: #0c5a5e;
+  --brand-dark: #07393c;
+  --on: #ffffff;
+  --gold: #d99b26;
+  --gold-bg: #fdf5e0;
+  --red: #b42336;
+  --ok: #0d7a3b;
+  --ok-bg: #e8f8ee;
+  --err-bg: #fdecee;
+  --line: #cfe0dc;
+  --shadow: 0 8px 24px rgba(12, 90, 94, 0.08);
+  --shadow-sm: 0 2px 10px rgba(12, 90, 94, 0.06);
+  --radius: 14px;
+  --dock-h: 112px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #081416;
+    --bg-soft: #0f2023;
+    --card: #12262a;
+    --fg: #e8f3f1;
+    --mut: #9ab5b7;
+    --brand: #4dc4b7;
+    --brand-dark: #051c1d;
+    --on: #051f1e;
+    --gold: #ecc058;
+    --gold-bg: #2b2411;
+    --red: #ff8c99;
+    --ok: #6be095;
+    --ok-bg: #11291b;
+    --err-bg: #2e1418;
+    --line: #214041;
+    --shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+    --shadow-sm: 0 3px 12px rgba(0, 0, 0, 0.24);
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #081416;
+  --bg-soft: #0f2023;
+  --card: #12262a;
+  --fg: #e8f3f1;
+  --mut: #9ab5b7;
+  --brand: #4dc4b7;
+  --brand-dark: #051c1d;
+  --on: #051f1e;
+  --gold: #ecc058;
+  --gold-bg: #2b2411;
+  --red: #ff8c99;
+  --ok: #6be095;
+  --ok-bg: #11291b;
+  --err-bg: #2e1418;
+  --line: #214041;
+  --shadow: 0 10px 28px rgba(0, 0, 0, 0.36);
+  --shadow-sm: 0 3px 12px rgba(0, 0, 0, 0.24);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 16px/1.68 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+/* Sticky Top App Bar */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: color-mix(in srgb, var(--card) 94%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+.topbar-in {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 9px 14px;
+}
+.tb-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--fg);
+  min-width: 0;
+}
+.tb-brand img {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: #fff;
+  padding: 2px;
+  border: 1px solid var(--line);
+  flex-shrink: 0;
+}
+.tb-title {
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tb-title strong { display: block; font-size: 0.96rem; color: var(--brand); }
+.tb-title span { display: block; font-size: 0.74rem; color: var(--mut); }
+.tb-actions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.icon-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
+  color: var(--fg);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Main Content */
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 16px 14px calc(var(--dock-h) + 26px + env(safe-area-inset-bottom, 0px));
+}
+
+h1 { font-size: clamp(1.45rem, 4.8vw, 1.9rem); line-height: 1.3; margin: 0; }
+h2 {
+  font-size: 1.32rem;
+  color: var(--brand);
+  margin: 6px 0 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+h3 { font-size: 1.08rem; margin: 0 0 8px; color: var(--fg); }
+
+.ar {
+  font-family: 'Amiri', serif;
+  direction: rtl;
+  text-align: right;
+  font-size: 1.55rem;
+  line-height: 2.15;
+  display: block;
+}
+.ar-inline {
+  font-family: 'Amiri', serif;
+  direction: rtl;
+  font-size: 1.25rem;
+  color: var(--brand);
+}
+.mut { color: var(--mut); font-size: 0.9rem; }
+
+/* Cards & Surfaces */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Hero Banner */
+.hero {
+  background: linear-gradient(145deg, #0c5a5e 0%, #07393c 100%);
+  color: #fff;
+  border-radius: 20px;
+  padding: 22px 18px 20px;
+  margin-bottom: 14px;
+  text-align: center;
+  border-bottom: 5px solid #e6b342;
+  box-shadow: var(--shadow);
+  position: relative;
+  overflow: hidden;
+}
+.hero-logo {
+  display: inline-block;
+  background: #fff;
+  border-radius: 20px;
+  padding: 7px;
+  border: 3px solid #e6b342;
+  margin-bottom: 12px;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+}
+.hero-logo img { display: block; width: min(56vw, 172px); height: auto; border-radius: 13px; }
+.hero .ar {
+  font-size: clamp(1.38rem, 5.2vw, 1.85rem);
+  text-align: center;
+  color: #f4d275;
+  line-height: 1.75;
+  margin-bottom: 4px;
+}
+.hero-en { font-size: 0.88rem; color: #b5e7e2; margin: 2px 0 8px; letter-spacing: 0.03em; }
+.hero p { margin: 4px auto; max-width: 500px; color: #eaf6f5; }
+.hero-pill {
+  display: inline-block;
+  margin-top: 10px;
+  background: rgba(244, 210, 117, 0.18);
+  border: 1px solid rgba(244, 210, 117, 0.65);
+  color: #f9e29c;
+  font-weight: 700;
+  font-size: 0.92rem;
+  padding: 4px 14px;
+  border-radius: 999px;
+}
+
+/* Quick Stats Strip */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+.stat-box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 6px;
+  text-align: center;
+  box-shadow: var(--shadow-sm);
+}
+.stat-box strong { display: block; font-size: 1.15rem; color: var(--brand); line-height: 1.25; }
+.stat-box span { font-size: 0.78rem; color: var(--mut); }
+
+/* Feature Launcher Grid */
+.feat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  margin-bottom: 14px;
+}
+.feat-tile {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 8px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--fg);
+  box-shadow: var(--shadow-sm);
+  transition: transform .14s, border-color .14s;
+}
+.feat-tile:hover { transform: translateY(-2px); border-color: var(--brand); }
+.feat-ico {
+  width: 38px;
+  height: 38px;
+  margin: 0 auto 6px;
+  border-radius: 11px;
+  background: var(--bg-soft);
+  color: var(--brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.22rem;
+}
+.feat-tile strong { display: block; font-size: 0.94rem; line-height: 1.25; }
+.feat-tile span { font-size: 0.75rem; color: var(--mut); }
+
+/* Offer Card */
+.offer-card {
+  background: linear-gradient(180deg, var(--card) 0%, var(--gold-bg) 100%);
+  border: 1.5px solid var(--gold);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-sm);
+}
+.offer-price { font-size: 1.45rem; font-weight: 700; color: var(--red); }
+
+/* Buttons */
+button, .btn {
+  font: 600 0.94rem 'Hind Siliguri', sans-serif;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background: var(--brand);
+  color: var(--on);
+  border: 1.5px solid var(--brand);
+  border-radius: 10px;
+  padding: 8px 14px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform .12s, opacity .14s, background .14s;
+  line-height: 1.3;
+}
+button:hover, .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+button:active, .btn:active { transform: translateY(0); }
+button.alt, .btn.alt { background: transparent; color: var(--brand); border-color: var(--line); }
+button.alt:hover, .btn.alt:hover { border-color: var(--brand); }
+button.sm, .btn.sm { padding: 5px 10px; font-size: 0.85rem; border-radius: 8px; }
+.row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* Chip scroller for many topics */
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.chips button {
+  padding: 5px 11px;
+  font-size: 0.86rem;
+  border-radius: 999px;
+}
+.chips button.alt { background: var(--card); color: var(--fg); border-color: var(--line); }
+
+/* Dictionary letters */
+.letters-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 10px;
+  direction: rtl;
+  justify-content: center;
+}
+.letters-grid button {
+  min-width: 34px;
+  height: 34px;
+  padding: 0 6px;
+  font-family: 'Amiri', serif;
+  font-size: 1.12rem;
+  border-radius: 8px;
+}
+
+/* Search wrapper */
+.search-row { display: flex; gap: 6px; align-items: center; }
+input, select, textarea {
+  font: 400 0.98rem 'Hind Siliguri', sans-serif;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1.5px solid var(--line);
+  border-radius: 10px;
+  background: var(--bg);
+  color: var(--fg);
+  transition: border-color .15s, box-shadow .15s;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--brand) 18%, transparent);
+}
+label { display: block; margin-bottom: 10px; font-weight: 600; font-size: 0.95rem; }
+label > input, label > select, label > textarea { margin-top: 4px; }
+
+/* Dictionary / Vocab / Dialogue lines */
+.line {
+  border-top: 1px solid var(--line);
+  padding: 12px 6px;
+  border-radius: 6px;
+  transition: background .15s;
+}
+.line:first-child { border-top: 0; }
+.line.playing {
+  background: color-mix(in srgb, var(--gold) 22%, transparent);
+  padding-inline: 10px;
+}
+.line-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+.nom .bn { display: none; }
+.hide-ar .ar { visibility: hidden; }
+
+dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0; }
+dt { color: var(--mut); }
+dd { margin: 0; font-weight: 600; }
+
+/* Quiz */
+.quiz-prog {
+  height: 7px;
+  background: var(--bg-soft);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.quiz-prog > div {
+  height: 100%;
+  background: linear-gradient(90deg, var(--brand), var(--gold));
+  transition: width .25s ease;
+}
+.quiz-opts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+.quiz-opts button {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 11px 14px;
+  background: var(--bg-soft);
+  color: var(--fg);
+  border-color: var(--line);
+}
+.quiz-opts button.correct {
+  background: var(--ok-bg);
+  color: var(--ok);
+  border-color: var(--ok);
+}
+.quiz-opts button.wrong {
+  background: var(--err-bg);
+  color: var(--red);
+  border-color: var(--red);
+}
+
+/* Share Hub */
+.share-card {
+  border: 1.5px solid var(--gold);
+  background: linear-gradient(180deg, var(--card) 0%, var(--bg-soft) 100%);
+  text-align: center;
+}
+.share-btns {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px 0;
+}
+.share-btns button, .share-btns a { flex: 1 1 130px; max-width: 180px; }
+.sh-wa { background: #128c45; border-color: #128c45; color: #fff; }
+.sh-fb { background: #1877f2; border-color: #1877f2; color: #fff; }
+.sh-tg { background: #0088cc; border-color: #0088cc; color: #fff; }
+.invite-box {
+  text-align: left;
+  background: var(--card);
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  font-size: 0.9rem;
+  color: var(--mut);
+  white-space: pre-line;
+  margin: 10px 0;
+}
+.qr-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+.qr-wrap img {
+  width: 170px;
+  height: 170px;
+  background: #fff;
+  padding: 6px;
+  border-radius: 12px;
+  border: 2px solid var(--line);
+}
+
+audio { width: 100%; margin: 8px 0; }
+#photo { max-width: 120px; border-radius: 10px; margin-bottom: 10px; border: 1px solid var(--line); }
+
+/* Bottom App Dock (5×2 icons) */
+nav#nav {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 40;
+  background: color-mix(in srgb, var(--card) 96%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.06);
+}
+.nav-grid {
+  max-width: 680px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 7px 2px 6px;
+  color: var(--mut);
+  text-decoration: none;
+  font-size: 0.76rem;
+  font-weight: 500;
+  position: relative;
+  line-height: 1.2;
+}
+nav a .ico { font-size: 1.05rem; line-height: 1.1; }
+nav a.on {
+  color: var(--brand);
+  font-weight: 700;
+  background: color-mix(in srgb, var(--brand) 12%, transparent);
+  border-radius: 10px;
+}
+nav a.on::after {
+  content: "";
+  position: absolute;
+  bottom: 2px;
+  left: 28%;
+  right: 28%;
+  height: 2.5px;
+  border-radius: 2px;
+  background: var(--gold);
+}
+
+/* Toast Notification */
+#toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--dock-h) + 12px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  z-index: 60;
+  background: var(--fg);
+  color: var(--bg);
+  padding: 10px 18px;
+  border-radius: 12px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  max-width: min(92vw, 480px);
+  text-align: center;
+  box-shadow: 0 8px 26px rgba(0, 0, 0, 0.3);
+}
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+@media (max-width: 420px) {
+  .stats-row { grid-template-columns: repeat(2, 1fr); }
+  .feat-grid { grid-template-columns: repeat(2, 1fr); }
+  main { padding-inline: 11px; }
+}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="tb-brand" href="#home">
+      <img src="logo.png" alt="Logo">
+      <div class="tb-title">
+        <strong>Arabic Skills Academy BD</strong>
+        <span>আরবি ভাষা দক্ষতা একাডেমী</span>
+      </div>
+    </a>
+    <div class="tb-actions">
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="থিম পরিবর্তন করুন" title="ডার্ক/লাইট মোড">🌙</button>
+      <a href="#share" class="icon-btn" aria-label="অ্যাপ শেয়ার করুন" title="শেয়ার করুন" style="text-decoration:none">📤</a>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+<nav id="nav" aria-label="প্রধান মেনু"></nav>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="data.js"></script>
+<script>
+const $ = (s) => document.querySelector(s);
+const app = $("#app");
+const MAIN_SITE = "https://ubaidullahalmasrur-create.github.io/arabic-skills-academy/";
+const card = (h, cls = "") => `<div class="card ${cls}">${h}</div>`;
+const toBn = (n) => Number(n).toLocaleString("bn-BD");
+const esc = (s) => String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+
+// State
+let hi = 0, ti = 0, cur = 0, token = 0, files = {}, quiz = null, quizMode = "all", vocabQ = "", photoObjUrl = null;
+
+// Theme Toggle (persisted)
+const themeBtn = $("#themeBtn");
+function applyTheme(mode) {
+  if (mode === "dark" || mode === "light") {
+    document.documentElement.dataset.theme = mode;
+    themeBtn.textContent = mode === "dark" ? "☀️" : "🌙";
+  } else {
+    delete document.documentElement.dataset.theme;
+    const isDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+    themeBtn.textContent = isDark ? "☀️" : "🌙";
+  }
+}
+try { applyTheme(localStorage.getItem("asab_app_theme") || ""); } catch { applyTheme(""); }
+themeBtn.onclick = () => {
+  const isDark = document.documentElement.dataset.theme === "dark" ||
+    (!document.documentElement.dataset.theme && window.matchMedia("(prefers-color-scheme: dark)").matches);
+  const next = isDark ? "light" : "dark";
+  applyTheme(next);
+  try { localStorage.setItem("asab_app_theme", next); } catch {}
+};
+
+// Toast
+let toastTimer;
+function toast(m, ms = 2600) {
+  const t = $("#toast");
+  t.textContent = m;
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, ms);
+}
+
+// Safe Copy Helper (works inside Facebook & WhatsApp WebViews!)
+async function copyText(text, msg = "কপি হয়েছে ✓") {
+  try {
+    if (navigator.clipboard && window.isSecureContext) {
+      await navigator.clipboard.writeText(text);
+    } else {
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.cssText = "position:fixed;opacity:0;left:-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand("copy");
+      ta.remove();
+    }
+    toast(msg);
+  } catch {
+    toast("লেখাটি চেপে ধরে কপি করুন");
+  }
+}
+
+// Speech Synthesis
+const NOSOUND = "আওয়াজ চালু হচ্ছে না। Chrome ব্রাউজারে খুলুন, ভলিউম বাড়ান ও ফোনের Text-to-speech সেটিংসে আরবি ভয়েস ডাউনলোড করুন।";
+function stop() {
+  token++;
+  window.speechSynthesis && speechSynthesis.cancel();
+  document.querySelectorAll(".playing").forEach((e) => e.classList.remove("playing"));
+}
+function say(text, done) {
+  const synth = window.speechSynthesis;
+  const voices = synth ? synth.getVoices() : [];
+  if (!synth || (voices.length && !voices.some((v) => v.lang && v.lang.toLowerCase().startsWith("ar")))) {
+    toast(NOSOUND, 5500);
+    return;
+  }
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "ar-SA";
+  u.rate = 0.78;
+  const arV = voices.filter((v) => v.lang && v.lang.toLowerCase().startsWith("ar"));
+  const pick = arV.find((v) => /maged|majed|tarik|naayf|hamed|shakir|male/i.test(v.name)) || arV[0];
+  if (pick) u.voice = pick;
+  if (done) u.onend = done;
+  let ok = false;
+  const my = token;
+  u.onstart = () => { ok = true; };
+  u.onerror = (e) => { if (e.error !== "interrupted" && e.error !== "canceled") toast(NOSOUND, 5000); };
+  synth.speak(u);
+  setTimeout(() => { if (!ok && my === token && !synth.speaking) toast(NOSOUND, 5000); }, 3200);
+}
+function playAll(times) {
+  stop();
+  const my = token, k = K[cur];
+  let i = 0, r = 0;
+  const els = [...document.querySelectorAll("#lines .line")];
+  (function next() {
+    if (my !== token) return;
+    els.forEach((e) => e.classList.remove("playing"));
+    if (i >= k.s.length) return;
+    els[i].classList.add("playing");
+    els[i].scrollIntoView({ behavior: "smooth", block: "center" });
+    say(k.s[i][0], () => { if (++r >= times) { r = 0; i++; } next(); });
+  })();
+}
+
+// Reusable UI snippets
+const pair = (a) => a.map(([x, y]) =>
+  `<div class="line"><span class="ar" lang="ar">${x}</span><div class="line-foot"><span class="bn">${y}</span><button type="button" class="alt sm" data-say="${esc(x)}" aria-label="শুনুন">▶ শুনুন</button></div></div>`
+).join("");
+const meaningBtn = () => `<button type="button" class="alt sm" data-meaning>${document.body.classList.contains("nom") ? "👁 অর্থ দেখান" : "🙈 অর্থ লুকান"}</button>`;
+const chips = (list, sel, key) => `<div class="chips">${list.map((x, i) => `<button type="button" class="${i == sel ? "" : "alt"}" data-${key}="${i}">${x[0]}</button>`).join("")}</div>`;
+
+// Dictionary Engine (2,101 words + 2,088 verb/plural/root forms preserved!)
+const norm = (s) => s.replace(/[\u064B-\u065F\u0670]/g, "").replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").normalize("NFC").trim();
+const LETTERS = [..."ابتثجحخدذرزسشصضطظعغفقكلمنوهي"];
+function entry([w, bn]) {
+  const f = F[w] || {};
+  const ar = (x) => `<span class="ar-inline" lang="ar" dir="rtl">${x}</span>`;
+  const info = f.m
+    ? `ফে'ল (মাযী) · মুযারে: ${ar(f.m)} · মাসদার: ${ar(f.s)}`
+    : f.p
+      ? `একবচন: ${ar(w)} · বহুবচন: ${f.p === "—" ? "প্রযোজ্য নয়" : ar(f.p)}`
+      : "";
+  return `<div class="line"><span class="ar" lang="ar">${w}</span><b class="bn">${bn}</b><div class="line-foot"><div class="mut">${info}${f.r && f.r !== "—" ? ` · মাদ্দা: ${ar(f.r)}` : ""}</div><button type="button" class="alt sm" data-say="${esc(w)}">▶ শুনুন</button></div></div>`;
+}
+function lookup(q) {
+  const w = q.trim();
+  if (!/[\u0621-\u064A]/.test(w)) return "";
+  const e = encodeURIComponent(norm(w) === w ? w : w.replace(/[\u064B-\u065F\u0670]/g, ""));
+  return `<div class="line"><b>বিস্তারিত তাহকীক (বাইরের অভিধান)</b><div class="row" style="margin-top:6px"><a class="btn sm" target="_blank" rel="noopener" href="https://www.almaany.com/ar/dict/ar-ar/${e}/">আল-মাআনী</a><a class="btn sm alt" target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/${e}">Wiktionary</a></div></div>`;
+}
+function dict(q) {
+  const n = norm(q);
+  if (n.length === 1 && LETTERS.includes(n)) {
+    const r = D.filter(([a]) => norm(a).startsWith(n)).sort((x, y) => norm(x[0]).localeCompare(norm(y[0]), "ar"));
+    return `<p class="mut" style="margin:0 0 8px"><b class="ar-inline">${n}</b> দিয়ে <b>${toBn(r.length)}টি</b> শব্দ পাওয়া গেছে</p>` + r.map(entry).join("");
+  }
+  const has = (x) => x && norm(x).includes(n);
+  const r = D.filter(([a, b]) => {
+    const f = F[a] || {};
+    return !n || has(a) || b.normalize("NFC").includes(n) || has(f.p) || has(f.m) || has(f.s) || (f.r && f.r.replace(/ /g, "") === n.replace(/ /g, ""));
+  });
+  const countHtml = `<p class="mut" style="margin:0 0 8px">${n ? `ফলাফল: <b>${toBn(r.length)}টি</b> শব্দ` : `মোট <b>${toBn(D.length)}টি</b> শব্দ (প্রথম ৩০টি দেখানো হচ্ছে)`}</p>`;
+  return lookup(q) + (r.length ? countHtml + r.slice(0, n ? 60 : 30).map(entry).join("") : `<p style="margin:8px 0">এই অ্যাপের অভিধানে শব্দটি নেই। আরবি শব্দ হলে ওপরের বাইরের অভিধানে দেখুন।</p>`);
+}
+
+function contactCard() {
+  return card(
+    `<h3>যোগাযোগ ও পেমেন্ট</h3>
+    <p class="mut" style="margin:0 0 6px">WhatsApp · imo · বিকাশ · নগদ (পার্সোনাল)</p>
+    <p style="margin:0 0 10px"><b style="font-size:1.35rem;color:var(--brand);user-select:all;letter-spacing:0.03em">${PHONE}</b></p>
+    <div class="row">
+      <a class="btn sm" href="tel:+88${PHONE}">📞 কল</a>
+      <a class="btn sm sh-wa" href="https://wa.me/88${PHONE}" target="_blank" rel="noopener">WhatsApp</a>
+      <button type="button" class="alt sm" data-copy="${PHONE}" data-msg-ok="নম্বর কপি হয়েছে ✓">নম্বর কপি</button>
+    </div>`
+  );
+}
+
+// Invite message builder for sharing
+function getInviteMsg() {
+  return [
+    "🌟 Arabic Skills Academy Bangladesh — আরবি ভাষা শেখার সম্পূর্ণ বাংলা অ্যাপ!",
+    "📖 ২,১০০+ শব্দের আরবি-বাংলা অভিধান (বহুবচন ও মাদ্দাসহ)",
+    "🕌 ৯টি খুতবা (অডিও + মুখস্থ যাচাই)",
+    "💬 ১৬টি হিওয়ার ও ১৫টি বিষয়ভিত্তিক তা'বীর",
+    "🧠 শব্দভান্ডার, কুইজ, রুটিন ও লাইভ Google Meet ক্লাস",
+    "",
+    `📲 সরাসরি খুলুন (ফ্রি): ${APP_URL}`,
+    `📞 যোগাযোগ / WhatsApp: ${PHONE}`
+  ].join("\n");
+}
+
+// Quiz helper
+function buildQuiz(mode) {
+  let pool = [];
+  if (mode === "daily") pool = DAILY.filter((x) => !x[0].includes("…"));
+  else if (mode === "khutba") pool = K.flatMap((k) => k.v);
+  else if (mode === "dict") pool = D.slice(0, 400);
+  else pool = [...DAILY.filter((x) => !x[0].includes("…")), ...K.flatMap((k) => k.v)];
+  const uniq = [];
+  const seen = new Set();
+  for (const it of pool) {
+    if (it && it[0] && it[1] && !seen.has(it[1])) { seen.add(it[1]); uniq.push(it); }
+  }
+  const mix = (a) => [...a].sort(() => Math.random() - 0.5);
+  const picked = mix(uniq).slice(0, Math.min(8, uniq.length));
+  return {
+    i: 0,
+    score: 0,
+    answered: false,
+    q: picked.map((c) => ({
+      c,
+      o: mix([c[1], ...mix(uniq.filter((x) => x[1] !== c[1])).slice(0, 3).map((x) => x[1])])
+    }))
+  };
+}
+
+// Views (all 10 tabs!)
+const V = {
+  home() {
+    const d = Math.ceil((new Date("2027-01-21T21:00:00+06:00") - Date.now()) / 864e5);
+    return `
+      <section class="hero">
+        <div class="hero-logo"><img src="logo.png" alt="আরবি ভাষা দক্ষতা একাডেমী বাংলাদেশের লোগো"></div>
+        <span class="ar" lang="ar">أَكَادِيمِيَّةُ الْمَهَارَاتِ الْعَرَبِيَّةِ بَنْغَلَادِيش</span>
+        <h1>আরবি ভাষা দক্ষতা একাডেমী বাংলাদেশ</h1>
+        <div class="hero-en">Arabic Skills Academy Bangladesh</div>
+        <p>শুনুন, বলুন, মুখস্থ করুন — অনলাইনে আরবি ভাষা প্রশিক্ষণ ও অনুশীলনের সম্পূর্ণ অ্যাপ।</p>
+        ${d > 0 ? `<div class="hero-pill">⏳ ক্লাস শুরু হতে ${toBn(d)} দিন বাকি</div>` : ""}
+      </section>
+
+      <div class="stats-row">
+        <div class="stat-box"><strong>${toBn(D.length)}+</strong><span>অভিধান শব্দ</span></div>
+        <div class="stat-box"><strong>${toBn(K.length)}টি</strong><span>খুতবা</span></div>
+        <div class="stat-box"><strong>${toBn(H.length)}টি</strong><span>হিওয়ার</span></div>
+        <div class="stat-box"><strong>${toBn(T.length)}টি</strong><span>তা'বীর</span></div>
+      </div>
+
+      <div class="feat-grid">
+        <a class="feat-tile" href="#khutba"><div class="feat-ico">🕌</div><strong>খুতবা</strong><span>পড়ুন ও মুখস্থ</span></a>
+        <a class="feat-tile" href="#hiwar"><div class="feat-ico">💬</div><strong>হিওয়ার</strong><span>কথোপকথন</span></a>
+        <a class="feat-tile" href="#tabir"><div class="feat-ico">✨</div><strong>তা'বীর</strong><span>বাকভঙ্গি</span></a>
+        <a class="feat-tile" href="#ovidhan"><div class="feat-ico">📖</div><strong>অভিধান</strong><span>আরবি ↔ বাংলা</span></a>
+        <a class="feat-tile" href="#shobdo"><div class="feat-ico">📚</div><strong>শব্দভান্ডার</strong><span>বহুবচনসহ</span></a>
+        <a class="feat-tile" href="#quiz"><div class="feat-ico">🧠</div><strong>কুইজ</strong><span>নিজেকে যাচাই</span></a>
+      </div>
+
+      ${card(`
+        <h3>🎁 ১ম ব্যাচ ভর্তি অফার</h3>
+        <p style="margin:0 0 10px">প্রথম ৫ জন ভর্তি হতে পারবেন <span class="offer-price">৫০০ টাকায়</span><br><span class="mut">নিয়মিত ভর্তি ফি: ২,০০০ টাকা • আসন সংখ্যা সীমিত</span></p>
+        <div class="row">
+          <a class="btn" href="#vorti">ভর্তি ফরম পূরণ করুন</a>
+          <a class="btn alt" href="#share">📤 সবাইকে শেয়ার করুন</a>
+        </div>
+      `, "offer-card")}
+
+      ${card(`
+        <h3>কোর্সের সংক্ষিপ্ত তথ্য</h3>
+        <dl>
+          <dt>সময়কাল</dt><dd>২১ জানুয়ারি – ৫ ফেব্রুয়ারি ২০২৭</dd>
+          <dt>সময়</dt><dd>রাত ৯টা – ১০টা (বাংলাদেশ সময়)</dd>
+          <dt>মাধ্যম</dt><dd>অনলাইন, Google Meet</dd>
+          <dt>একাডেমী পেজ</dt><dd><a href="${MAIN_SITE}" target="_blank" rel="noopener" style="color:var(--brand)">মূল ওয়েবসাইট দেখুন ↗</a></dd>
+        </dl>
+      `)}
+      ${contactCard()}
+    `;
+  },
+
+  vorti() {
+    return `
+      <h2>📝 ভর্তি ফরম</h2>
+      <form class="card" id="f">
+        <label>পূর্ণ নাম<input id="n" autocomplete="name" required></label>
+        <label>মোবাইল নম্বর<input id="m" type="tel" autocomplete="tel" placeholder="01XXXXXXXXX" required></label>
+        <label>হোয়াটসঅ্যাপ নম্বর<input id="w" type="tel" placeholder="01XXXXXXXXX বা +966..." required></label>
+        <label>Gmail ঠিকানা<input id="g" type="email" autocomplete="email" placeholder="name@gmail.com" required></label>
+        <label>বিকাশ/নগদ ট্রানজ্যাকশন আইডি (টাকা পাঠিয়ে থাকলে)<input id="tx" placeholder="ঐচ্ছিক"></label>
+        <label>আপনার ছবি প্রিভিউ (ঐচ্ছিক)<input id="ph" type="file" accept="image/*"></label>
+        <img id="photo" alt="আপনার বাছাই করা ছবি" hidden>
+        <label>ঠিকানা (জেলা)<input id="a" placeholder="যেমন: ঢাকা"></label>
+        <label>আরবি জানার স্তর
+          <select id="l">
+            <option>একেবারে নতুন</option>
+            <option>পড়তে পারি</option>
+            <option>কিছু বলতে পারি</option>
+          </select>
+        </label>
+        <button type="submit" style="width:100%;padding:11px">আবেদনের বার্তা তৈরি করুন</button>
+      </form>
+      <div id="out"></div>
+      ${card(`
+        <h3>ভর্তির সহজ ধাপ</h3>
+        <ol style="margin:0;padding-left:20px">
+          <li>ফরম পূরণ করে WhatsApp-এ পাঠান।</li>
+          <li>ফি ও অফার আসন খালি আছে কি না নিশ্চিত হয়ে বিকাশ বা নগদে টাকা দিন।</li>
+          <li>ট্রানজ্যাকশন আইডি পাঠান।</li>
+          <li>রুটিন পাতা থেকে Google Meet ক্লাসে যোগ দিন।</li>
+        </ol>
+      `)}
+      ${contactCard()}
+    `;
+  },
+
+  khutba() {
+    const k = K[cur];
+    return `
+      <h2>🕌 খুতবা মুখস্থ</h2>
+      <div class="chips">${K.map((x, i) => `<button type="button" class="${i == cur ? "" : "alt"}" data-k="${i}">${x.t}</button>`).join("")}</div>
+      ${card(`
+        <h3>শায়খের কণ্ঠে শুনুন</h3>
+        ${files[cur] || k.audio
+          ? `<audio controls loop src="${files[cur] || k.audio}"></audio>`
+          : `<p class="mut" style="margin:0 0 8px">এই খুতবার রেকর্ডিং এখনো যুক্ত হয়নি। আপনার ফোনে অডিও থাকলে বেছে নিন, তা বারবার লুপে বাজবে।</p>`}
+        <input type="file" id="af" accept="audio/*" aria-label="অডিও ফাইল বাছাই">
+      `)}
+      ${k.src ? card(`<h3>শায়খদের মূল উৎস</h3>${k.src.map(([n, u]) => `<p style="margin:4px 0"><a style="color:var(--brand);font-weight:600" href="${u}" target="_blank" rel="noopener">${n} ↗</a></p>`).join("")}<p class="mut" style="margin:6px 0 0">নিচের অনুশীলন খুতবাটি একাডেমির অ্যাপের জন্য আলাদাভাবে লেখা। এটি কোনো শায়খের বক্তব্য নয়।</p>`) : ""}
+      ${card(`
+        <div class="row" style="margin-bottom:8px">
+          <button type="button" data-play="1">▶ পুরো খুতবা</button>
+          <button type="button" data-play="3">🔁 প্রতি অংশ ৩ বার</button>
+          <button type="button" class="alt" data-stop>⏹ থামান</button>
+        </div>
+        <p class="mut" style="margin:0 0 8px">এই বোতামগুলো ফোনের যান্ত্রিক কণ্ঠ ব্যবহার করে।</p>
+        <div id="lines">${k.s.map(([a]) => `<div class="line" style="border-top:0;padding:6px 4px"><span class="ar" lang="ar">${a}</span></div>`).join("")}</div>
+        <div class="row" style="margin-top:10px">
+          <button type="button" class="alt sm" data-hide>🙈 আরবি লুকিয়ে মুখস্থ যাচাই</button>
+        </div>
+      `)}
+      ${card(`<h3>পুরো খুতবার বাংলা অর্থ</h3><div style="margin-bottom:8px">${meaningBtn()}</div>${k.s.map(([, b]) => `<p class="bn" style="margin:6px 0">${b}</p>`).join("")}`)}
+      ${card(`<h3>শব্দভান্ডার</h3>${pair(k.v)}`)}
+      ${k.p.length ? card(`<h3>তা'বীর (বাকভঙ্গি)</h3>${pair(k.p)}`) : ""}
+    `;
+  },
+
+  hiwar() {
+    return `
+      <h2>💬 حوار (আরবি কথোপকথন)</h2>
+      ${chips(H, hi, "h")}
+      ${card(`<div class="row" style="justify-content:space-between;margin-bottom:6px"><h3 style="margin:0">${H[hi][0]}</h3>${meaningBtn()}</div>${pair(H[hi][1])}`)}
+    `;
+  },
+
+  tabir() {
+    return `
+      <h2>✨ বিষয়ভিত্তিক ব্যবহারিক তা'বীর</h2>
+      ${chips(T, ti, "t")}
+      ${card(`<div class="row" style="justify-content:space-between;margin-bottom:6px"><h3 style="margin:0">${T[ti][0]}</h3>${meaningBtn()}</div>${pair(T[ti][1])}`)}
+    `;
+  },
+
+  ovidhan() {
+    return `
+      <h2>📖 আরবি ↔ বাংলা অভিধান</h2>
+      ${card(`
+        <div class="search-row">
+          <input id="q" type="text" inputmode="search" placeholder="আরবি, বাংলা বা মাদ্দা লিখুন (যেমন: كتاب বা বই)" aria-label="শব্দ খুঁজুন">
+          <button type="button" class="alt sm" id="clearQ" title="মুছে ফেলুন">✕</button>
+        </div>
+        <div class="row" style="justify-content:space-between;margin-top:10px">
+          ${meaningBtn()}
+          <span class="mut">মোট <b>${toBn(D.length)}টি</b> শব্দ</span>
+        </div>
+        <div class="letters-grid">${LETTERS.map((c) => `<button type="button" class="alt" data-letter="${c}">${c}</button>`).join("")}</div>
+      `)}
+      <div class="card" id="dl">${dict("")}</div>
+    `;
+  },
+
+  shobdo() {
+    const qNorm = vocabQ.trim().toLowerCase();
+    const list = W[wi][1].filter(([w, b, p]) => !qNorm || norm(w).includes(norm(qNorm)) || b.toLowerCase().includes(qNorm) || norm(p).includes(norm(qNorm)));
+    return `
+      <h2>📚 বিষয়ভিত্তিক শব্দার্থ</h2>
+      ${chips(W, wi, "w")}
+      ${card(`
+        <div class="row" style="justify-content:space-between;margin-bottom:10px">
+          <h3 style="margin:0">${W[wi][0]} (${toBn(list.length)}টি)</h3>
+          ${meaningBtn()}
+        </div>
+        <input id="vq" type="search" value="${esc(vocabQ)}" placeholder="এই বিভাগে খুঁজুন..." style="margin-bottom:8px">
+        ${list.map(([w, b, p]) => `
+          <div class="line">
+            <span class="ar" lang="ar">${w}</span>
+            <b class="bn">${b}</b>
+            <div class="line-foot">
+              <div class="mut">${wi == 1 ? "বহুবচন সম্বোধন" : "বহুবচন"}: <span class="ar-inline" lang="ar" dir="rtl">${p}</span></div>
+              <button type="button" class="alt sm" data-say="${esc(w)}">▶ শুনুন</button>
+            </div>
+          </div>
+        `).join("") || `<p class="mut">কোনো শব্দ মেলেনি।</p>`}
+      `)}
+      ${card(`<h3>দৈনন্দিন কথা</h3>${pair(DAILY)}`)}
+    `;
+  },
+
+  quiz() {
+    if (!quiz) quiz = buildQuiz(quizMode);
+    const modeChips = [["all","সব মিশিয়ে"],["daily","দৈনন্দিন"],["khutba","খুতবার শব্দ"],["dict","অভিধান"]];
+    const q = quiz.q[quiz.i];
+    const topBar = `<div class="chips">${modeChips.map(([id, lbl]) => `<button type="button" class="${quizMode === id ? "" : "alt"}" data-qmode="${id}">${lbl}</button>`).join("")}</div>`;
+    if (!q) {
+      const pct = Math.round((quiz.score / quiz.q.length) * 100);
+      const cheer = pct >= 80 ? "মাশাআল্লাহ! চমৎকার ফলাফল!" : pct >= 50 ? "খুব ভালো হয়েছে, আরেকটু অনুশীলন করুন!" : "আবার চেষ্টা করুন, ইনশাআল্লাহ পারবেন!";
+      return `<h2>🧠 কুইজ ফলাফল</h2>${topBar}` + card(`
+        <div style="text-align:center;padding:10px 0">
+          <div style="font-size:2.4rem">🎉</div>
+          <h3 style="font-size:1.5rem;color:var(--brand);margin:6px 0">স্কোর: ${toBn(quiz.score)} / ${toBn(quiz.q.length)}</h3>
+          <p class="mut">${cheer}</p>
+          <button type="button" data-again>🔁 আবার কুইজ দিন</button>
+        </div>
+      `);
+    }
+    const progress = ((quiz.i) / quiz.q.length) * 100;
+    return `
+      <h2>🧠 কুইজ (${toBn(quiz.i + 1)} / ${toBn(quiz.q.length)})</h2>
+      ${topBar}
+      ${card(`
+        <div class="quiz-prog"><div style="width:${progress}%"></div></div>
+        <div class="row" style="justify-content:space-between">
+          <span class="mut">স্কোর: <b>${toBn(quiz.score)}</b></span>
+          <button type="button" class="alt sm" data-say="${esc(q.c[0])}">▶ উচ্চারণ শুনুন</button>
+        </div>
+        <span class="ar" lang="ar" style="text-align:center;font-size:2rem;margin:10px 0">${q.c[0]}</span>
+        <p style="text-align:center;margin:0 0 8px;color:var(--mut)">সঠিক বাংলা অর্থ কোনটি?</p>
+        <div class="quiz-opts">${q.o.map((o, idx) => `<button type="button" data-ans-idx="${idx}">${esc(o)}</button>`).join("")}</div>
+        <div id="res" style="margin-top:12px;text-align:center"></div>
+      `)}
+    `;
+  },
+
+  routine() {
+    return `
+      <h2>📅 ক্লাস রুটিন ও নোটিশ</h2>
+      ${card(`
+        <dl>
+          <dt>শুরু</dt><dd>২১ জানুয়ারি ২০২৭</dd>
+          <dt>শেষ</dt><dd>৫ ফেব্রুয়ারি ২০২৭</dd>
+          <dt>সময়</dt><dd>রাত ৯টা – ১০টা (বাংলাদেশ)</dd>
+          <dt>মাধ্যম</dt><dd>Google Meet (লাইভ)</dd>
+        </dl>
+      `)}
+      ${card(`
+        <h3>অনলাইন লাইভ ক্লাস</h3>
+        <p class="mut" style="margin:0 0 10px">ভর্তিকৃত শিক্ষার্থীদের জন্য, প্রতিদিন রাত ৯টা – ১০টা।</p>
+        <div class="row">
+          <a class="btn" href="${MEET}" target="_blank" rel="noopener">🎥 Google Meet-এ যোগ দিন</a>
+          <button type="button" class="alt" data-copy="${MEET}" data-msg-ok="Meet লিংক কপি হয়েছে ✓">লিংক কপি</button>
+        </div>
+      `)}
+      <h2>📢 নোটিশ</h2>
+      ${card(`<h3>ভর্তি চলছে</h3><p style="margin:0">প্রথম ৫ জনের জন্য ভর্তি ফি মাত্র <b>৫০০ টাকা</b>। আসন সীমিত!</p>`)}
+      ${card(`<h3>ক্লাসের প্রস্তুতি</h3><p style="margin:0">খাতা, কলম ও হেডফোন রাখুন। ক্লাস শুরুর ৫ মিনিট আগে যুক্ত হন।</p>`)}
+      ${contactCard()}
+    `;
+  },
+
+  share() {
+    const invite = getInviteMsg();
+    const isWeb = /^https?:\/\//i.test(APP_URL);
+    return `
+      <h2>📤 সবার সাথে শেয়ার করুন</h2>
+      ${card(`
+        <p class="mut" style="margin:0 0 8px">বন্ধু, সহপাঠী, মাদ্রাসা গ্রুপ বা পরিবারে আরবি শেখার এই সম্পূর্ণ অ্যাপটি এক ট্যাপেই পাঠিয়ে দিন!</p>
+        <div class="share-btns">
+          ${navigator.share ? `<button type="button" id="nativeShareBtn">📲 শেয়ার করুন</button>` : ""}
+          <a class="btn sh-wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(invite)}">WhatsApp</a>
+          <a class="btn sh-fb" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(APP_URL)}">Facebook</a>
+          <a class="btn sh-tg" target="_blank" rel="noopener" href="https://t.me/share/url?url=${encodeURIComponent(APP_URL)}&text=${encodeURIComponent("Arabic Skills Academy Bangladesh — আরবি শেখার সম্পূর্ণ অ্যাপ!")}">Telegram</a>
+          <button type="button" class="alt" data-copy="${APP_URL}" data-msg-ok="অ্যাপের লিংক কপি হয়েছে ✓">🔗 লিংক কপি</button>
+        </div>
+        <div class="invite-box">${esc(invite)}</div>
+        <button type="button" class="alt sm" id="copyInviteBtn">📋 সম্পূর্ণ আমন্ত্রণ বার্তা কপি করুন (imo/SMS-এর জন্য)</button>
+        ${isWeb ? `
+          <div class="qr-wrap">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&margin=8&data=${encodeURIComponent(APP_URL)}" alt="অ্যাপ শেয়ার করার QR কোড" onerror="this.parentElement.hidden=true">
+            <small class="mut">মোবাইল ক্যামেরা দিয়ে স্ক্যান করেও খোলা যাবে</small>
+          </div>
+        ` : ""}
+      `, "share-card")}
+      ${card(`
+        <h3>📱 মোবাইলে অ্যাপের মতো সেভ করুন</h3>
+        <p class="mut" style="margin:0">Chrome বা Safari ব্রাউজারের মেনু থেকে <b>“Add to Home screen”</b> চাপলে এটি আপনার ফোনের স্ক্রিনে আসল অ্যাপের মতোই থাকবে।</p>
+      `)}
+    `;
+  }
+};
+
+const TABS = [
+  ["home", "হোম", "🏠"],
+  ["vorti", "ভর্তি", "📝"],
+  ["khutba", "খুতবা", "🕌"],
+  ["hiwar", "হিওয়ার", "💬"],
+  ["tabir", "তা'বীর", "✨"],
+  ["ovidhan", "অভিধান", "📖"],
+  ["shobdo", "শব্দ", "📚"],
+  ["quiz", "কুইজ", "🧠"],
+  ["routine", "রুটিন", "📅"],
+  ["share", "শেয়ার", "📤"]
+];
+
+function page() {
+  const h = location.hash.slice(1);
+  return V[h] ? h : "home";
+}
+function render() {
+  const curPage = page();
+  app.innerHTML = V[curPage]();
+  $("#nav").innerHTML = `<div class="nav-grid">${TABS.map(([id, label, ico]) =>
+    `<a href="#${id}" class="${id === curPage ? "on" : ""}"><span class="ico" aria-hidden="true">${ico}</span><span>${label}</span></a>`
+  ).join("")}</div>`;
+}
+
+// Event Delegation
+app.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const d = b.dataset;
+
+  if (b.id === "clearQ") { $("#q").value = ""; $("#dl").innerHTML = dict(""); $("#q").focus(); return; }
+  if (b.id === "copyInviteBtn") { copyText(getInviteMsg(), "সম্পূর্ণ আমন্ত্রণ বার্তা কপি হয়েছে ✓"); return; }
+  if (b.id === "nativeShareBtn" && navigator.share) {
+    navigator.share({ title: "Arabic Skills Academy Bangladesh", text: getInviteMsg(), url: APP_URL }).catch(() => {});
+    return;
+  }
+  if ("meaning" in d) {
+    const off = document.body.classList.toggle("nom");
+    b.textContent = off ? "👁 অর্থ দেখান" : "🙈 অর্থ লুকান";
+    return;
+  }
+  if (d.letter) { stop(); $("#q").value = d.letter; $("#dl").innerHTML = dict(d.letter); $("#dl").scrollIntoView({ behavior: "smooth" }); return; }
+  if (d.w) { stop(); wi = +d.w; vocabQ = ""; render(); return; }
+  if (d.h) { stop(); hi = +d.h; render(); return; }
+  if (d.t) { stop(); ti = +d.t; render(); return; }
+  if (d.qmode) { quizMode = d.qmode; quiz = buildQuiz(quizMode); render(); return; }
+  if (d.say) { stop(); say(d.say); return; }
+  if (d.k) { stop(); cur = +d.k; render(); return; }
+  if (d.play) { playAll(+d.play); return; }
+  if ("stop" in d) { stop(); return; }
+  if ("hide" in d) {
+    const lines = $("#lines");
+    const h = lines.classList.toggle("hide-ar");
+    b.textContent = h ? "👁 আরবি দেখান" : "🙈 আরবি লুকিয়ে মুখস্থ যাচাই";
+    return;
+  }
+  if (d.copy !== undefined) { copyText(d.copy, d.msgOk || "কপি হয়েছে ✓"); return; }
+  if (d.msg !== undefined) { copyText($("#msg").value, "আবেদনের বার্তা কপি হয়েছে ✓"); return; }
+  if ("again" in d) { quiz = buildQuiz(quizMode); render(); return; }
+  if (d.ansIdx !== undefined) {
+    if (quiz.answered) return;
+    quiz.answered = true;
+    const q = quiz.q[quiz.i];
+    const picked = q.o[+d.ansIdx];
+    const ok = picked === q.c[1];
+    if (ok) quiz.score++;
+    app.querySelectorAll("[data-ans-idx]").forEach((btn, idx) => {
+      btn.disabled = true;
+      if (q.o[idx] === q.c[1]) btn.classList.add("correct");
+      else if (idx === +d.ansIdx) btn.classList.add("wrong");
+    });
+    $("#res").innerHTML = `<p style="margin:0 0 8px;font-weight:700;color:${ok ? "var(--ok)" : "var(--red)"}">${ok ? "✔ সঠিক উত্তর! মাশাআল্লাহ!" : "✘ সঠিক উত্তর: " + esc(q.c[1])}</p><button type="button" data-next>পরের প্রশ্ন →</button>`;
+    return;
+  }
+  if ("next" in d) { quiz.i++; quiz.answered = false; render(); return; }
+});
+
+app.addEventListener("input", (e) => {
+  if (e.target.id === "q") $("#dl").innerHTML = dict(e.target.value);
+  if (e.target.id === "vq") { vocabQ = e.target.value; const pos = e.target.selectionStart; render(); const inp = $("#vq"); if (inp) { inp.focus(); inp.setSelectionRange(pos, pos); } }
+});
+
+app.addEventListener("change", (e) => {
+  if (e.target.id === "ph") {
+    if (photoObjUrl) { URL.revokeObjectURL(photoObjUrl); photoObjUrl = null; }
+    const f = e.target.files[0], i = $("#photo");
+    i.hidden = !f;
+    if (f) { photoObjUrl = URL.createObjectURL(f); i.src = photoObjUrl; }
+  }
+  if (e.target.id === "af" && e.target.files[0]) {
+    stop();
+    if (files[cur]) URL.revokeObjectURL(files[cur]);
+    files[cur] = URL.createObjectURL(e.target.files[0]);
+    render();
+  }
+});
+
+app.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const hasPhoto = $("#ph").files && $("#ph").files[0];
+  const m = [
+    "আসসালামু আলাইকুম। আমি Arabic Skills Academy Bangladesh-এর আরবি ভাষা কোর্সে ভর্তি হতে চাই।",
+    `নাম: ${$("#n").value}`,
+    `মোবাইল: ${$("#m").value}`,
+    `হোয়াটসঅ্যাপ: ${$("#w").value}`,
+    `Gmail: ${$("#g").value}`,
+    `ট্রানজ্যাকশন আইডি: ${$("#tx").value || "এখনো দিইনি"}`,
+    `জেলা: ${$("#a").value || "-"}`,
+    `স্তর: ${$("#l").value}`
+  ].join("\n");
+  $("#out").innerHTML = card(`
+    <h3>আবেদনের বার্তা তৈরি হয়েছে ✓</h3>
+    <p class="mut" style="margin:0 0 8px">নিচের বোতাম চেপে WhatsApp-এ পাঠান। না খুললে কপি করে <b>${PHONE}</b> নম্বরে পাঠান।</p>
+    ${hasPhoto ? `<p style="margin:0 0 8px;color:var(--red)"><b>ছবি নিজে থেকে যাবে না।</b> WhatsApp চ্যাট খুলে ছবিটিও সংযুক্ত করে পাঠান।</p>` : ""}
+    <textarea id="msg" rows="7" readonly aria-label="আবেদনের বার্তা"></textarea>
+    <div class="row" style="margin-top:10px">
+      <a class="btn sh-wa" target="_blank" rel="noopener" href="https://wa.me/88${PHONE}?text=${encodeURIComponent(m)}">WhatsApp-এ পাঠান</a>
+      <button type="button" class="alt" data-msg>📋 কপি করুন</button>
+    </div>
+  `);
+  $("#msg").value = m;
+  $("#out").scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+addEventListener("hashchange", () => { stop(); render(); scrollTo(0, 0); });
+window.speechSynthesis && speechSynthesis.getVoices();
+render();
+</script>
+</body>
+</html>
